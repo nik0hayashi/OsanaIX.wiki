@@ -7,4 +7,4 @@
 ***
 
 
-## Made by Osana Team®, Niko Hayashi and Osana Sasaki! 
+_Made by Osana Team®, Niko Hayashi and Osana Sasaki! _
